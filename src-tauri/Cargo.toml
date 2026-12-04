@@ -1,0 +1,25 @@
+[package]
+name = "nexo"
+version = "0.1.0"
+description = "Nexo: catatan desktop minimalis"
+authors = ["Nexo"]
+edition = "2021"
+
+[lib]
+name = "nexo_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-single-instance = "2"
+serde_json = "1"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
