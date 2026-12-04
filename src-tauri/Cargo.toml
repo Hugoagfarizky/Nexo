@@ -2,7 +2,8 @@
 name = "nexo"
 version = "0.1.0"
 description = "Nexo: catatan desktop minimalis"
-authors = ["Nexo"]
+authors = ["Hugo Agfarizky"]
+license = "MIT"
 edition = "2021"
 
 [lib]

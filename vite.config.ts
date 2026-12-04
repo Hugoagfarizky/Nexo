@@ -4,6 +4,8 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+  // Relative asset paths work both inside Tauri and under /Nexo/ on GitHub Pages.
+  base: './',
   plugins: [react(), tailwindcss()],
   clearScreen: false,
   server: {

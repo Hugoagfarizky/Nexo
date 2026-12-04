@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "description": "Nexo: catatan desktop minimalis untuk hal yang dikerjakan berikutnya.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
