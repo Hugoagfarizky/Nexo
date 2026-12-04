@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="src-tauri/app-icon.svg" alt="Logo Nexo" width="88" height="88" />
+  <img src="public/nexo-logo.svg" alt="Logo Nexo" width="88" height="88" />
   <h1>Nexo</h1>
   <p><strong>Catatan desktop minimalis untuk hal yang ingin kamu kerjakan berikutnya.</strong></p>
 
@@ -58,10 +58,10 @@ cd src-tauri && cargo test
 npm run tauri build  # installer NSIS di src-tauri/target/release/bundle/nsis
 ```
 
-Ikon aplikasi dibuat dari `src-tauri/app-icon.svg`:
+Ikon aplikasi dibuat dari `public/nexo-logo.svg`, logo yang sama dengan favicon dan sidebar:
 
 ```bash
-npx tauri icon src-tauri/app-icon.svg
+npx tauri icon public/nexo-logo.svg
 ```
 
 ## Tech stack
