@@ -84,12 +84,12 @@ export default function App() {
           </header>
 
           {status === 'error' && (
-            <p role="alert" className="mx-7 mb-3 rounded-lg bg-[#fef2f2] px-4 py-2.5 text-[13px] text-[#991b1b]">
+            <p role="alert" className="mx-7 mb-3 rounded-lg bg-danger-tint px-4 py-2.5 text-[13px] text-danger-ink">
               Data catatan tidak bisa dibaca. Perubahan tidak disimpan sampai Nexo dibuka ulang.
             </p>
           )}
           {saveFailed && (
-            <p role="alert" className="mx-7 mb-3 rounded-lg bg-[#fef2f2] px-4 py-2.5 text-[13px] text-[#991b1b]">
+            <p role="alert" className="mx-7 mb-3 rounded-lg bg-danger-tint px-4 py-2.5 text-[13px] text-danger-ink">
               Perubahan terakhir belum tersimpan. Nexo akan mencoba lagi saat kamu mengetik.
             </p>
           )}

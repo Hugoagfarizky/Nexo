@@ -12,6 +12,7 @@
   --surface-sidebar: light-dark(#f4faf9, #131d1c);
   --surface-hover: light-dark(#ecf6f4, #1a2726);
   --border: light-dark(#e3ecea, #243433);
+  --border-strong: light-dark(#b7c9c6, #3b5250);
   --accent: light-dark(#0d9488, #2dd4bf);
   --accent-strong: light-dark(#0f766e, #5eead4);
   --accent-deep: light-dark(#115e59, #99f6e4);
@@ -20,6 +21,8 @@
   --text: light-dark(#0b2e2b, #e6f2f0);
   --text-muted: light-dark(#5b7470, #8fa8a4);
   --danger: light-dark(#dc2626, #f87171);
+  --danger-tint: light-dark(#fef2f2, #3a1414);
+  --danger-ink: light-dark(#991b1b, #fecaca);
 
   --font-ui: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, sans-serif;
   --font-display: "Segoe UI Variable Display", "Segoe UI", Inter, system-ui, sans-serif;
@@ -30,6 +33,7 @@
   --color-sidebar: var(--surface-sidebar);
   --color-hover: var(--surface-hover);
   --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
   --color-accent: var(--accent);
   --color-accent-strong: var(--accent-strong);
   --color-accent-deep: var(--accent-deep);
@@ -38,6 +42,8 @@
   --color-ink: var(--text);
   --color-muted: var(--text-muted);
   --color-danger: var(--danger);
+  --color-danger-tint: var(--danger-tint);
+  --color-danger-ink: var(--danger-ink);
   --font-sans: var(--font-ui);
   --font-display: var(--font-display);
 }

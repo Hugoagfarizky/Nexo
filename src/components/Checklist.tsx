@@ -49,7 +49,7 @@ export function Checklist({ note }: { note: Note }) {
               aria-label={item.text ? `Tandai "${item.text}"` : 'Tandai item'}
               onClick={() => toggleItem(note.id, item.id)}
               className={`nexo-transition grid size-[18px] shrink-0 place-items-center rounded-full border-[1.5px] ${
-                item.done ? 'border-accent bg-accent text-white' : 'border-[#b7c9c6] hover:border-accent'
+                item.done ? 'border-accent bg-accent text-white' : 'border-line-strong hover:border-accent'
               }`}
             >
               {item.done && <Check size={12} strokeWidth={3} className="check-pop" aria-hidden="true" />}
